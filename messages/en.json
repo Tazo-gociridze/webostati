@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "cases": "Cases",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Web Studio in Georgia",
+    "title": "We build websites",
+    "titleHighlight": "that sell",
+    "subtitle": "We craft fast, beautiful, and SEO-optimised websites for Georgian businesses. webostati is your reliable digital partner.",
+    "cta": "Start a Project",
+    "ctaSecondary": "Our Work"
+  },
+  "stats": {
+    "projects": "completed projects",
+    "clients": "happy clients",
+    "years": "years of experience",
+    "support": "support"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "End-to-end digital solutions to grow your business",
+    "web": {
+      "title": "Web Development",
+      "desc": "Corporate websites, e-commerce, landing pages — projects of any complexity."
+    },
+    "seo": {
+      "title": "SEO Optimisation",
+      "desc": "Ranking on the first page of Google for the Georgian market."
+    },
+    "design": {
+      "title": "UI/UX Design",
+      "desc": "Modern, intuitive interfaces that keep customers engaged."
+    },
+    "mobile": {
+      "title": "Mobile-First",
+      "desc": "Perfect display on every device — 100% responsive."
+    },
+    "viewAll": "All Services"
+  },
+  "cases": {
+    "title": "Our Cases",
+    "subtitle": "See what we have built for our clients",
+    "viewAll": "All Cases",
+    "viewProject": "View Project"
+  },
+  "cta": {
+    "title": "Ready to start a project?",
+    "subtitle": "Contact us and get a reply within 24 hours",
+    "button": "Free Consultation"
+  },
+  "footer": {
+    "description": "webostati — a web studio creating digital products for Georgian businesses.",
+    "links": "Links",
+    "contact": "Contact",
+    "rights": "All rights reserved"
+  },
+  "servicesPage": {
+    "hero": {
+      "title": "Our Services",
+      "subtitle": "End-to-end digital solutions — from design to development"
+    },
+    "process": {
+      "title": "How We Work",
+      "step1": { "title": "Consultation", "desc": "We meet, listen, and analyse your needs" },
+      "step2": { "title": "Design", "desc": "We create a prototype and visual concept" },
+      "step3": { "title": "Development", "desc": "We write clean code and build functionality" },
+      "step4": { "title": "Launch", "desc": "We test, optimise, and go live" }
+    }
+  },
+  "casesPage": {
+    "hero": {
+      "title": "Our Cases",
+      "subtitle": "Real problems, real solutions"
+    },
+    "filter": {
+      "all": "All",
+      "web": "Websites",
+      "ecommerce": "E-Commerce",
+      "landing": "Landings"
+    }
+  }
+}
